@@ -1,1 +1,1 @@
-rootProject.name = "my-service"
+rootProject.name = "demo-service"

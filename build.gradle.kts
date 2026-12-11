@@ -6,7 +6,7 @@ plugins {
 
 group = "com.aryak"
 version = "1.0.0-SNAPSHOT"
-description = "my-service"
+description = "demo-service"
 
 java {
     toolchain {
