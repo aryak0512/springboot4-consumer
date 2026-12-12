@@ -1,1 +1,1 @@
-rootProject.name = "demo-service"
+rootProject.name = "springboot4-consumer"

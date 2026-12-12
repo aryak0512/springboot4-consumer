@@ -6,7 +6,7 @@ plugins {
 
 group = "com.aryak"
 version = "1.0.0-SNAPSHOT"
-description = "demo-service"
+description = "springboot4-consumer"
 
 java {
     toolchain {
