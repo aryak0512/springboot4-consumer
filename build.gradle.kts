@@ -21,11 +21,10 @@ repositories {
 
 dependencies {
 
-    //implementation("com.aryak:superlib-core:1.0.0-SNAPSHOT")
     implementation("org.springframework.boot:spring-boot-starter-webmvc")
     testImplementation("org.springframework.boot:spring-boot-starter-webmvc-test")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
-    //implementation("com.aryak.wonderlib:wonderlib-core:1.1-SNAPSHOT")
+    implementation("com.aryak:wonderlib-logging-spring-starter:1.0.0-SNAPSHOT")
 }
 
 tasks.withType<Test> {
